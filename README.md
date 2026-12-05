@@ -1,4 +1,4 @@
-# A Collection of Free Latter-day Saint Resources 
+# Latter-day Saint Resources 
 
  \- [Todd Jones](https://www.toddrjones.com/)
 
@@ -29,6 +29,8 @@ Cumorah and lds growth stats
    - See statistical analyses [here](https://www.cumorah.com/countries/reachingNations/)
 - [The Power of Everyday Missionaries](https://www.goodreads.com/en/book/show/17210417-the-power-of-everyday-missionaries) - fantastic book by Clayton Christensen about how to better share the gospel
 
+https://ldschurchgrowth.blogspot.com/2026/06/comprehensive-historical-database-of.html 
+
 ---
 
 ### News
@@ -58,10 +60,106 @@ Cumorah and lds growth stats
 
 ---
 
+### Study
+- gospel library
+- Maxwell 
+- Ask Gramps
+- Old institute manuals - gospel and world religions, etc. 
+- Gospel topics essays 
+- https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/essays?lang=eng 
+- Patriarchal blessings - how to access 
+- Magazines
+- https://www.churchofjesuschrist.org/study/magazines?lang=eng 
+- Bible app - https://www.youversion.com/bible-app  
+- Bible commentary or something from other faiths 
+- https://www.churchofjesuschrist.org/study/books-and-lessons?lang=eng 
+- FAIR 
+
+---
+
+### Church history
+- Joseph smith papers
+- Saints
+- Historical newspapers 
+- Truman Madsen https://www.youtube.com/watch?v=ea2v84iPrRM
+- Juvenile instructors
+- https://www.churchofjesuschrist.org/study/books-and-lessons/church-history?lang=eng 
+
+---
+
+### Books
+- Hurlbut Bible (for kids)
+- https://www.heritage-history.com/site/hclass/biblical_kingdoms/ebooks/pdf/hurlbut_bible.pdf 
+- https://support.deseretbook.com/article/224-free-books-with-bookshelf-app 
+- https://www.churchofjesuschrist.org/study/manual/jesus-the-christ?lang=eng 
+- Books
+  - Eyring dad
+  - Eyring
+  - Monson
+  - Hinckley
+  - Faust
+  - Nelson 1 and 2
+  - Rough Stone Rolling
+  - Maxwell
+  - Oaks
+  - History of the Prophet Joseph by His Mother (librivox)
+  - PPP autobiography
+  - PPP key to the science of theology
+  - David O. McKay and the Rise of Modern Mormonism
+  - Arrington
+  - Jacob Hamblin
+  - Wilford Woodruff
+  - George Q. Cannon - My first mission 
+  - Saints
+  - Parley P Pratt Autobiography, Key to the Science of Theology
+- https://support.deseretbook.com/article/224-free-books-with-bookshelf-app 
+
+---
+
+### Data
+- LDS Hymn stats 
+- https://github.com/cgood92/general-conference-stats 
+
+---
+
+### Hymns
+- lds hymn project
+- Old hymnbook
+- New hymnbook
+- https://www.stgeorgeguitarlessons.com/lds-hymns 
+
+---
+
+### Genealogy
+- family search
+- family tree
+- Relative finder
+- Reverse indexing
+- Famous people
+- Copy some of the stuff from the other repo
+- Ancestor look alikes
+- Patriarchal blessings 
+
+---
+
+### Service 
+- JustServe 
+
+---
+
+### Maps
+- Historical church sites
+
+---
+
+### Videos
+- World reports
+- BYUTV
+- The Chosen
+- Meet the Mormons
+- MTC one
+- The new one about the SLC temple 
+
+---
+
 Disclaimer: This site may contain errors and in no way do we guarantee the accuracy or quality of the references. In no event will we be liable for any loss or damage.
-
-
-
-
-
-
