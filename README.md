@@ -24,12 +24,10 @@ Skip to:
 
 - [Growth of The Church of Jesus Christ of Latter-day Saints](https://ldschurchgrowth.blogspot.com/) - blog about baptisms, new missions, new stakes, new temples, etc.
 Cumorah and lds growth stats 
-  - You can get a free version by [downloading the Deseret Bookshelf app](https://support.deseretbook.com/article/224-free-books-with-bookshelf-app)
 - [Cumorah.com](https://www.cumorah.com/) - expansive site with [analyses for each country](https://www.cumorah.com/countries/viewReports) along with many other things
    - See statistical analyses [here](https://www.cumorah.com/countries/reachingNations/)
 - [The Power of Everyday Missionaries](https://www.goodreads.com/en/book/show/17210417-the-power-of-everyday-missionaries) - fantastic book by Clayton Christensen about how to better share the gospel
-
-https://ldschurchgrowth.blogspot.com/2026/06/comprehensive-historical-database-of.html 
+  - You can get a free version by [downloading the Deseret Bookshelf app](https://support.deseretbook.com/article/224-free-books-with-bookshelf-app)
 
 ---
 
@@ -120,8 +118,9 @@ https://ldschurchgrowth.blogspot.com/2026/06/comprehensive-historical-database-o
 ---
 
 ### Data
-- https://github.com/cgood92/general-conference-stats
-- LDS Hymn Stats 
+- [LDS Hymn Stats](https://hymnstats.joeystanley.com/overview.html) - how often hymns are sung
+- [Comprehensive Historical Database of United States Church Statistics](https://ldschurchgrowth.blogspot.com/2026/06/comprehensive-historical-database-of.html) - data on membership, number of wards, etc., with some data going back to 1983
+  - Access the spreadsheet [here](https://docs.google.com/spreadsheets/d/11NCy8lXvYc1WF2xolw8p0wz8acbAcbjX/edit?usp=sharing&ouid=118215152793027939078&rtpof=true&sd=true)
 
 ---
 
@@ -129,7 +128,7 @@ https://ldschurchgrowth.blogspot.com/2026/06/comprehensive-historical-database-o
 - lds hymn project
 - Old hymnbook
 - New hymnbook
-- https://www.stgeorgeguitarlessons.com/lds-hymns 
+- [LDS Hymns for Guitar](https://www.stgeorgeguitarlessons.com/lds-hymns) - free arrangements for guitar 
 
 ---
 
@@ -150,8 +149,11 @@ https://ldschurchgrowth.blogspot.com/2026/06/comprehensive-historical-database-o
 
 ---
 
-### Maps
-- Historical church sites
+### Maps and Locations
+- [Church Property Locations & Schedule Resources](https://www.churchofjesuschrist.org/learn/locations?lang=eng)
+  - Includes links to: find a church, ward maps, find a temple, visitors' centers, historic sites, temple square and church HQ, distribution services, home storage centers, employment centers, family history centers, institutes, welfare locations, Deseret Industries, temple square events, pageants, and trek sites
+- [Church history maps](https://www.churchofjesuschrist.org/study/scriptures/history-maps?lang=eng) - maps of Palmyra, Kirtland, westward movement, etc.
+- [Map of where 20+ main church history sites are located](https://newsroom.churchofjesuschrist.org/article/map-of-the-churchs-20-plus-historic-sites-in-the-us)
 
 ---
 
