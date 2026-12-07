@@ -15,7 +15,7 @@ Skip to:
 - [General Conference Talks](https://www.churchofjesuschrist.org/study/general-conference?lang=eng)
    - Talks back to 1971. You can also find talks by speaker
 - [Scripture Citation Index](https://scriptures.byu.edu/) - see which conference talks cited given scriptures
-- [Footnotes from conference talks](https://github.com/BYU-ODH/general-conference-footnotes-db?st_source=ai_overview)
+- [Footnotes from conference talks](https://github.com/BYU-ODH/general-conference-footnotes-db)
   - From ["“How Beautiful Are the Feet” The Use of Footnotes in General Conference Reports"](https://rsc.byu.edu/vol-24-no-2-2023/how-beautiful-are-feet)
 
 ---
@@ -81,8 +81,10 @@ https://ldschurchgrowth.blogspot.com/2026/06/comprehensive-historical-database-o
   - Organized into topics such as documents, journals, administrative records, revelations and translations, and histories
 - [Saints](https://www.churchofjesuschrist.org/study/books-and-lessons/church-history/saints?lang=eng) - a series of four books on church history from 1815-2020
   - Associated podcast at [Spotify](https://open.spotify.com/show/3lGZZKk6QXUgb6dIMMYaSd) and [Apple Podcasts](https://podcasts.apple.com/us/podcast/saints-podcast/id1491996695)
+- Truman Madsen's Joseph Smith Lectures
+  - [Lecture 1](https://www.youtube.com/watch?v=ea2v84iPrRM), [Lecture 2](https://www.youtube.com/watch?v=bVXkBX0JNjI&t=924s), [Lecture 3](https://www.youtube.com/watch?v=Gz5GzO00cSg), [Lecture 4](https://www.youtube.com/watch?v=juLZCcDaYxg), [Lecture 5](https://www.youtube.com/watch?v=NmPJiaWPf_c), [Lecture 6](https://www.youtube.com/watch?v=qzG7tsQP-i8), [Lecture 7](https://www.youtube.com/watch?v=Wcmej5FYWGU), [Lecture 8](https://www.youtube.com/watch?v=7S9JFyMj4QA)
+  - Also available from [BYU Speeches](https://speeches.byu.edu/speakers/truman-g-madsen/)
 - Historical newspapers 
-- Truman Madsen https://www.youtube.com/watch?v=ea2v84iPrRM
 - Juvenile instructors
 - https://www.churchofjesuschrist.org/study/books-and-lessons/church-history?lang=eng 
 
