@@ -63,13 +63,13 @@ https://ldschurchgrowth.blogspot.com/2026/06/comprehensive-historical-database-o
 ### Study
 - gospel library
 - Maxwell 
-- Ask Gramps
+- [Ask Gramps](https://askgramps.org/) - answers to gospel questions 
 - Old institute manuals - gospel and world religions, etc. 
 - Gospel topics essays 
 - https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/essays?lang=eng 
 - Patriarchal blessings - how to access 
 - [Church magazines](https://www.churchofjesuschrist.org/study/magazines?lang=eng)
-  - Includes [Liahona](https://www.churchofjesuschrist.org/study/magazines/liahona?lang=eng) (back to 1977), [For the Strength of Youth](https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng), [YA Weekly](https://www.churchofjesuschrist.org/study/magazines/ya-weekly?lang=eng, [Ensign](https://www.churchofjesuschrist.org/study/magazines/ensign-19712020?lang=eng) (back to 1971), and [Friend](https://www.churchofjesuschrist.org/study/magazines/friend?lang=eng) (back to 1971)
+  - Includes [Liahona](https://www.churchofjesuschrist.org/study/magazines/liahona?lang=eng) (back to 1977), [For the Strength of Youth](https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng), [YA Weekly](https://www.churchofjesuschrist.org/study/magazines/ya-weekly?lang=eng), [Ensign](https://www.churchofjesuschrist.org/study/magazines/ensign-19712020?lang=eng) (back to 1971), and [Friend](https://www.churchofjesuschrist.org/study/magazines/friend?lang=eng) (back to 1971)
 - [Bible app](https://www.youversion.com/bible-app) - free app with thousands of versions of the Bible, such as the New International Version
 - https://www.churchofjesuschrist.org/study/books-and-lessons?lang=eng 
 - FAIR 
@@ -77,8 +77,10 @@ https://ldschurchgrowth.blogspot.com/2026/06/comprehensive-historical-database-o
 ---
 
 ### Church history
-- Joseph smith papers
-- Saints
+- [Joseph Smith Papers](https://www.josephsmithpapers.org/) - digitized records of Joseph Smith
+  - Organized into topics such as documents, journals, administrative records, revelations and translations, and histories
+- [Saints](https://www.churchofjesuschrist.org/study/books-and-lessons/church-history/saints?lang=eng) - a series of four books on church history from 1815-2020
+  - Associated podcast at [Spotify](https://open.spotify.com/show/3lGZZKk6QXUgb6dIMMYaSd) and [Apple Podcasts](https://podcasts.apple.com/us/podcast/saints-podcast/id1491996695)
 - Historical newspapers 
 - Truman Madsen https://www.youtube.com/watch?v=ea2v84iPrRM
 - Juvenile instructors
