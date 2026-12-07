@@ -120,8 +120,8 @@ https://ldschurchgrowth.blogspot.com/2026/06/comprehensive-historical-database-o
 ---
 
 ### Data
-- LDS Hymn stats 
-- https://github.com/cgood92/general-conference-stats 
+- https://github.com/cgood92/general-conference-stats
+- LDS Hymn Stats 
 
 ---
 
@@ -146,7 +146,7 @@ https://ldschurchgrowth.blogspot.com/2026/06/comprehensive-historical-database-o
 ---
 
 ### Service 
-- JustServe 
+- [JustServe](https://www.justserve.org/) - site to find service opportunities
 
 ---
 
