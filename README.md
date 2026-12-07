@@ -121,6 +121,8 @@ Cumorah and lds growth stats
 - [LDS Hymn Stats](https://hymnstats.joeystanley.com/overview.html) - how often hymns are sung
 - [Comprehensive Historical Database of United States Church Statistics](https://ldschurchgrowth.blogspot.com/2026/06/comprehensive-historical-database-of.html) - data on membership, number of wards, etc., with some data going back to 1983
   - Access the spreadsheet [here](https://docs.google.com/spreadsheets/d/11NCy8lXvYc1WF2xolw8p0wz8acbAcbjX/edit?usp=sharing&ouid=118215152793027939078&rtpof=true&sd=true)
+- [Footnotes from conference talks](https://github.com/BYU-ODH/general-conference-footnotes-db)
+  - From ["“How Beautiful Are the Feet” The Use of Footnotes in General Conference Reports"](https://rsc.byu.edu/vol-24-no-2-2023/how-beautiful-are-feet)
 
 ---
 
