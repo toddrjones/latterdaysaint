@@ -68,10 +68,9 @@ https://ldschurchgrowth.blogspot.com/2026/06/comprehensive-historical-database-o
 - Gospel topics essays 
 - https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/essays?lang=eng 
 - Patriarchal blessings - how to access 
-- Magazines
-- https://www.churchofjesuschrist.org/study/magazines?lang=eng 
-- Bible app - https://www.youversion.com/bible-app  
-- Bible commentary or something from other faiths 
+- [Church magazines](https://www.churchofjesuschrist.org/study/magazines?lang=eng)
+  - Includes [Liahona](https://www.churchofjesuschrist.org/study/magazines/liahona?lang=eng) (back to 1977), [For the Strength of Youth](https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng), [YA Weekly](https://www.churchofjesuschrist.org/study/magazines/ya-weekly?lang=eng, [Ensign](https://www.churchofjesuschrist.org/study/magazines/ensign-19712020?lang=eng) (back to 1971), and [Friend](https://www.churchofjesuschrist.org/study/magazines/friend?lang=eng) (back to 1971)
+- [Bible app](https://www.youversion.com/bible-app) - free app with thousands of versions of the Bible, such as the New International Version
 - https://www.churchofjesuschrist.org/study/books-and-lessons?lang=eng 
 - FAIR 
 
