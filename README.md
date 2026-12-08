@@ -33,9 +33,9 @@ Cumorah and lds growth stats
 
 ### News
 
-- [Church News](https://www.thechurchnews.com/)
-- [Church Newsroom](https://newsroom.churchofjesuschrist.org/)
-- [World Report](https://newsroom.churchofjesuschrist.org/article/world-report)
+- [Church News](https://www.thechurchnews.com/) - church news, created in conjunction with [Deseret News](https://www.deseretnews.com/)
+- [Church Newsroom](https://newsroom.churchofjesuschrist.org/) - news for journalists and the general public
+- [World Report](https://newsroom.churchofjesuschrist.org/article/world-report) - twice-a-year video about global church happenings
 
 ---
 
