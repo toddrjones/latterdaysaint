@@ -69,7 +69,8 @@ Cumorah and lds growth stats
   - Includes [Liahona](https://www.churchofjesuschrist.org/study/magazines/liahona?lang=eng) (back to 1977), [For the Strength of Youth](https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng), [YA Weekly](https://www.churchofjesuschrist.org/study/magazines/ya-weekly?lang=eng), [Ensign](https://www.churchofjesuschrist.org/study/magazines/ensign-19712020?lang=eng) (back to 1971), and [Friend](https://www.churchofjesuschrist.org/study/magazines/friend?lang=eng) (back to 1971)
 - [Bible app](https://www.youversion.com/bible-app) - free app with thousands of versions of the Bible, such as the New International Version
 - https://www.churchofjesuschrist.org/study/books-and-lessons?lang=eng 
-- FAIR 
+- FAIR
+- [Scriptural Mastery lists](https://www.churchofjesuschrist.org/study/manual/book-of-mormon-teacher-resource-manual/appendix/scripture-mastery-lists?lang=eng) - 25 scriptures for each of the Standard Works that are good to memorize
 
 ---
 
@@ -83,11 +84,13 @@ Cumorah and lds growth stats
 ### Church history
 - [Joseph Smith Papers](https://www.josephsmithpapers.org/) - digitized records of Joseph Smith
   - Organized into topics such as documents, journals, administrative records, revelations and translations, and histories
+  - Associated podcast available [here](https://www.churchofjesuschrist.org/study/manual/joseph-smith-papers-podcasts?lang=eng)
 - [Saints](https://www.churchofjesuschrist.org/study/books-and-lessons/church-history/saints?lang=eng) - a series of four books on church history from 1815-2020
   - Associated podcast at [Spotify](https://open.spotify.com/show/3lGZZKk6QXUgb6dIMMYaSd) and [Apple Podcasts](https://podcasts.apple.com/us/podcast/saints-podcast/id1491996695)
 - Truman Madsen's Joseph Smith Lectures
   - [Lecture 1](https://www.youtube.com/watch?v=ea2v84iPrRM), [Lecture 2](https://www.youtube.com/watch?v=bVXkBX0JNjI&t=924s), [Lecture 3](https://www.youtube.com/watch?v=Gz5GzO00cSg), [Lecture 4](https://www.youtube.com/watch?v=juLZCcDaYxg), [Lecture 5](https://www.youtube.com/watch?v=NmPJiaWPf_c), [Lecture 6](https://www.youtube.com/watch?v=qzG7tsQP-i8), [Lecture 7](https://www.youtube.com/watch?v=Wcmej5FYWGU), [Lecture 8](https://www.youtube.com/watch?v=7S9JFyMj4QA)
   - Also available from [BYU Speeches](https://speeches.byu.edu/speakers/truman-g-madsen/)
+- [Answers to Church History Questions](https://www.churchofjesuschrist.org/study/video/answers-to-church-history-questions?lang=eng)
 - Historical newspapers 
 - Juvenile instructors
 - https://www.churchofjesuschrist.org/study/books-and-lessons/church-history?lang=eng 
