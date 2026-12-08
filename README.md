@@ -59,18 +59,24 @@ Cumorah and lds growth stats
 ---
 
 ### Study
-- gospel library
-- Maxwell 
+- [Gospel Library](https://www.churchofjesuschrist.org/study?lang=eng) - links to scriptures; general conference talks; Come, Follow Me manuals; music; handbooks; magazines; topics; video; etc.
 - [Ask Gramps](https://askgramps.org/) - answers to gospel questions 
-- Old institute manuals - gospel and world religions, etc. 
-- Gospel topics essays 
-- https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/essays?lang=eng 
+- [Institute manuals](https://www.churchofjesuschrist.org/study/books-and-lessons/institute?lang=eng)
+  - [Scripture course manuals](https://www.churchofjesuschrist.org/study/books-and-lessons/institute/scripture-courses?lang=eng) - these tend to go deeper than Come, Follow Me
+- [Gospel topics essays](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays?lang=eng) - thoughtful essays on many topics
 - Patriarchal blessings - how to access 
 - [Church magazines](https://www.churchofjesuschrist.org/study/magazines?lang=eng)
   - Includes [Liahona](https://www.churchofjesuschrist.org/study/magazines/liahona?lang=eng) (back to 1977), [For the Strength of Youth](https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng), [YA Weekly](https://www.churchofjesuschrist.org/study/magazines/ya-weekly?lang=eng), [Ensign](https://www.churchofjesuschrist.org/study/magazines/ensign-19712020?lang=eng) (back to 1971), and [Friend](https://www.churchofjesuschrist.org/study/magazines/friend?lang=eng) (back to 1971)
 - [Bible app](https://www.youversion.com/bible-app) - free app with thousands of versions of the Bible, such as the New International Version
 - https://www.churchofjesuschrist.org/study/books-and-lessons?lang=eng 
 - FAIR 
+
+---
+
+### Apps
+
+- Gospel Library
+- Tools
 
 ---
 
@@ -165,7 +171,7 @@ Cumorah and lds growth stats
 - The Chosen
 - Meet the Mormons
 - MTC one
-- The new one about the SLC temple 
+- The new one about the SLC temple
 
 ---
 
