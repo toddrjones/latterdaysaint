@@ -106,12 +106,11 @@ Cumorah and lds growth stats
 
 ### Books
 - [Hurlbut Bible](https://www.heritage-history.com/site/hclass/biblical_kingdoms/ebooks/pdf/hurlbut_bible.pdf) (for children)
-- [Free books from Deseret Book](https://support.deseretbook.com/article/224-free-books-with-bookshelf-app)
-  - If you download their Bookshelf app, you can get books including the following for free:
-    - All These Things Shall Give Thee Experience – Neal A. Maxwell
-    - The Power of Everyday Missionaries – Clayton M. Christensen
-    - The Beginning of Better Days – Sheri Dew & Virginia Pearce
-    - Be Your Best Self – Thomas S. Monson
+- [Free books from Deseret Book](https://support.deseretbook.com/article/224-free-books-with-bookshelf-app). If you download their Bookshelf app, you can get books including the following for free:
+  - All These Things Shall Give Thee Experience – Neal A. Maxwell
+  - The Power of Everyday Missionaries – Clayton M. Christensen
+  - The Beginning of Better Days – Sheri Dew & Virginia Pearce
+  - Be Your Best Self – Thomas S. Monson
 - https://www.churchofjesuschrist.org/study/manual/jesus-the-christ?lang=eng 
 - Books
   - Eyring dad
