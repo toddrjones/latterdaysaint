@@ -64,7 +64,9 @@ Cumorah and lds growth stats
 - [Institute manuals](https://www.churchofjesuschrist.org/study/books-and-lessons/institute?lang=eng)
   - [Scripture course manuals](https://www.churchofjesuschrist.org/study/books-and-lessons/institute/scripture-courses?lang=eng) - these tend to go deeper than Come, Follow Me
 - [Gospel topics essays](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays?lang=eng) - thoughtful essays on many topics
-- *Patriarchal blessings - how to access*
+- [Patriarchal blessings](https://pb.churchofjesuschrist.org/pbrequest/home/personal)
+   - You can view your patriarchal blessing here
+   - You can also view the patriarchal blessings of your direct-line ancestors, provided someone has requested them. To do this, click on the [Family Blessings](https://pb.churchofjesuschrist.org/pbrequest/home/family) link at the top right of the page
 - [Church magazines](https://www.churchofjesuschrist.org/study/magazines?lang=eng)
   - Includes [Liahona](https://www.churchofjesuschrist.org/study/magazines/liahona?lang=eng) (back to 1977), [For the Strength of Youth](https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng), [YA Weekly](https://www.churchofjesuschrist.org/study/magazines/ya-weekly?lang=eng), [Ensign](https://www.churchofjesuschrist.org/study/magazines/ensign-19712020?lang=eng) (back to 1971), and [Friend](https://www.churchofjesuschrist.org/study/magazines/friend?lang=eng) (back to 1971)
 - [Bible app](https://www.youversion.com/bible-app) - free app with thousands of versions of the Bible, such as the New International Version
@@ -151,7 +153,8 @@ Cumorah and lds growth stats
 - Famous people
 - Copy some of the stuff from the other repo
 - Ancestor look alikes
-- Patriarchal blessings 
+- [Patriarchal blessings](https://pb.churchofjesuschrist.org/pbrequest/home/personal)
+   - You can also view the patriarchal blessings of your direct-line ancestors, provided someone has requested them. To do this, click on the [Family Blessings]
 
 ---
 
@@ -178,4 +181,4 @@ Cumorah and lds growth stats
 
 ---
 
-Disclaimer: This site may contain errors and in no way do we guarantee the accuracy or quality of the references. In no event will we be liable for any loss or damage.
+Disclaimer: This site is not affiliated with The Church of Jesus Christ of Latter-day Saints. It may contain errors and in no way do we guarantee the accuracy or quality of the references. In no event will we be liable for any loss or damage.
