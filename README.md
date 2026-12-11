@@ -98,8 +98,6 @@ Cumorah and lds growth stats
   - Videos: [Lecture 1](https://www.youtube.com/watch?v=ea2v84iPrRM), [Lecture 2](https://www.youtube.com/watch?v=bVXkBX0JNjI&t=924s), [Lecture 3](https://www.youtube.com/watch?v=Gz5GzO00cSg), [Lecture 4](https://www.youtube.com/watch?v=juLZCcDaYxg), [Lecture 5](https://www.youtube.com/watch?v=NmPJiaWPf_c), [Lecture 6](https://www.youtube.com/watch?v=qzG7tsQP-i8), [Lecture 7](https://www.youtube.com/watch?v=Wcmej5FYWGU), [Lecture 8](https://www.youtube.com/watch?v=7S9JFyMj4QA)
   - Also available from [BYU Speeches](https://speeches.byu.edu/speakers/truman-g-madsen/)
 - [Answers to Church History Questions](https://www.churchofjesuschrist.org/study/video/answers-to-church-history-questions?lang=eng)
-- Historical newspapers 
-- Juvenile instructors
 - https://www.churchofjesuschrist.org/study/books-and-lessons/church-history?lang=eng 
 
 ---
