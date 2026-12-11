@@ -42,7 +42,8 @@ Cumorah and lds growth stats
 ### Temples
 
 - [Church of Jesus Christ Temples](https://churchofjesuschristtemples.org/) - lots of information about temples, including construction status
-- [Book a temple appointment](https://tos.churchofjesuschrist.org/) 
+- [Book a temple appointment](https://tos.churchofjesuschrist.org/)
+- [Add names to the temple prayer roll](https://www.churchofjesuschrist.org/temples/prayer-roll?lang=eng)
 
 ---
 
@@ -69,17 +70,21 @@ Cumorah and lds growth stats
 - [Church magazines](https://www.churchofjesuschrist.org/study/magazines?lang=eng)
   - Includes [Liahona](https://www.churchofjesuschrist.org/study/magazines/liahona?lang=eng) (back to 1977), [For the Strength of Youth](https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng), [YA Weekly](https://www.churchofjesuschrist.org/study/magazines/ya-weekly?lang=eng), [Ensign](https://www.churchofjesuschrist.org/study/magazines/ensign-19712020?lang=eng) (back to 1971), and [Friend](https://www.churchofjesuschrist.org/study/magazines/friend?lang=eng) (back to 1971)
 - [Bible app](https://www.youversion.com/bible-app) - free app with thousands of versions of the Bible, such as the New International Version
-- https://www.churchofjesuschrist.org/study/books-and-lessons?lang=eng 
 - [Ask Gramps](https://askgramps.org/) - answers to gospel questions 
 - [FAIR](https://www.fairlatterdaysaints.org/) - more scholarly answers to gospel questions
 - [Scriptural Mastery lists](https://www.churchofjesuschrist.org/study/manual/book-of-mormon-teacher-resource-manual/appendix/scripture-mastery-lists?lang=eng) - 25 scriptures for each of the Standard Works that are good to memorize
 
 ---
 
-### Apps
+### Mobile Apps
 
-- Gospel Library
-- Tools
+- [List of mobile apps](https://www.churchofjesuschrist.org/learn/mobile-applications?lang=eng), including:
+   - [Gospel Library](https://www.churchofjesuschrist.org/learn/mobile-applications/gospel-library?lang=eng) - scriptures, conference talks, manuals, music, etc.
+   - [Member Tools](https://www.churchofjesuschrist.org/tools/help/about-member-tools?lang=eng) - directory, calendar, organizations, meetinghouses, etc.
+   - [Gospel for Kids](https://www.churchofjesuschrist.org/learn/mobile-applications/gospel-for-kids?lang=eng) - coloring, games, scripture stories, etc.
+   - [Gospel Stream](https://www.churchofjesuschrist.org/learn/gospel-stream-mobile-and-ott-app?lang=eng) - watch broadcasts and videos
+   - [Doctrinal Mastery](https://www.churchofjesuschrist.org/si/training/doctrinal-mastery-app-update?lang=eng) - memorize scriptures
+   - [FamilySearch Tree](https://www.familysearch.org/en/mobile-apps/family-tree-app) - family history
 
 ---
 
@@ -147,6 +152,7 @@ Cumorah and lds growth stats
 
 ### Genealogy
 - family search
+   - [FamilySearch Tree](https://www.familysearch.org/en/mobile-apps/family-tree-app) mobile app - family history
 - family tree
 - Relative finder
 - Reverse indexing
