@@ -60,7 +60,6 @@ Cumorah and lds growth stats
 
 ### Study
 - [Gospel Library](https://www.churchofjesuschrist.org/study?lang=eng) - links to scriptures; general conference talks; Come, Follow Me manuals; music; handbooks; magazines; topics; video; etc.
-- [Ask Gramps](https://askgramps.org/) - answers to gospel questions 
 - [Institute manuals](https://www.churchofjesuschrist.org/study/books-and-lessons/institute?lang=eng)
   - [Scripture course manuals](https://www.churchofjesuschrist.org/study/books-and-lessons/institute/scripture-courses?lang=eng) - these tend to go deeper than Come, Follow Me
 - [Gospel topics essays](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays?lang=eng) - thoughtful essays on many topics
@@ -71,7 +70,8 @@ Cumorah and lds growth stats
   - Includes [Liahona](https://www.churchofjesuschrist.org/study/magazines/liahona?lang=eng) (back to 1977), [For the Strength of Youth](https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng), [YA Weekly](https://www.churchofjesuschrist.org/study/magazines/ya-weekly?lang=eng), [Ensign](https://www.churchofjesuschrist.org/study/magazines/ensign-19712020?lang=eng) (back to 1971), and [Friend](https://www.churchofjesuschrist.org/study/magazines/friend?lang=eng) (back to 1971)
 - [Bible app](https://www.youversion.com/bible-app) - free app with thousands of versions of the Bible, such as the New International Version
 - https://www.churchofjesuschrist.org/study/books-and-lessons?lang=eng 
-- *FAIR*
+- [Ask Gramps](https://askgramps.org/) - answers to gospel questions 
+- [FAIR](https://www.fairlatterdaysaints.org/) - more scholarly answers to gospel questions
 - [Scriptural Mastery lists](https://www.churchofjesuschrist.org/study/manual/book-of-mormon-teacher-resource-manual/appendix/scripture-mastery-lists?lang=eng) - 25 scriptures for each of the Standard Works that are good to memorize
 
 ---
