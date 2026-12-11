@@ -95,7 +95,7 @@ Cumorah and lds growth stats
 - [Saints](https://www.churchofjesuschrist.org/study/books-and-lessons/church-history/saints?lang=eng) - a series of four books on church history from 1815-2020
   - Associated podcast at [Spotify](https://open.spotify.com/show/3lGZZKk6QXUgb6dIMMYaSd) and [Apple Podcasts](https://podcasts.apple.com/us/podcast/saints-podcast/id1491996695)
 - Truman Madsen's Joseph Smith Lectures
-  - [Lecture 1](https://www.youtube.com/watch?v=ea2v84iPrRM), [Lecture 2](https://www.youtube.com/watch?v=bVXkBX0JNjI&t=924s), [Lecture 3](https://www.youtube.com/watch?v=Gz5GzO00cSg), [Lecture 4](https://www.youtube.com/watch?v=juLZCcDaYxg), [Lecture 5](https://www.youtube.com/watch?v=NmPJiaWPf_c), [Lecture 6](https://www.youtube.com/watch?v=qzG7tsQP-i8), [Lecture 7](https://www.youtube.com/watch?v=Wcmej5FYWGU), [Lecture 8](https://www.youtube.com/watch?v=7S9JFyMj4QA)
+  - Videos: [Lecture 1](https://www.youtube.com/watch?v=ea2v84iPrRM), [Lecture 2](https://www.youtube.com/watch?v=bVXkBX0JNjI&t=924s), [Lecture 3](https://www.youtube.com/watch?v=Gz5GzO00cSg), [Lecture 4](https://www.youtube.com/watch?v=juLZCcDaYxg), [Lecture 5](https://www.youtube.com/watch?v=NmPJiaWPf_c), [Lecture 6](https://www.youtube.com/watch?v=qzG7tsQP-i8), [Lecture 7](https://www.youtube.com/watch?v=Wcmej5FYWGU), [Lecture 8](https://www.youtube.com/watch?v=7S9JFyMj4QA)
   - Also available from [BYU Speeches](https://speeches.byu.edu/speakers/truman-g-madsen/)
 - [Answers to Church History Questions](https://www.churchofjesuschrist.org/study/video/answers-to-church-history-questions?lang=eng)
 - Historical newspapers 
@@ -105,9 +105,13 @@ Cumorah and lds growth stats
 ---
 
 ### Books
-- Hurlbut Bible (for kids)
-- https://www.heritage-history.com/site/hclass/biblical_kingdoms/ebooks/pdf/hurlbut_bible.pdf 
-- https://support.deseretbook.com/article/224-free-books-with-bookshelf-app 
+- [Hurlbut Bible](https://www.heritage-history.com/site/hclass/biblical_kingdoms/ebooks/pdf/hurlbut_bible.pdf) (for children)
+- [Free books from Deseret Book](https://support.deseretbook.com/article/224-free-books-with-bookshelf-app)
+  - If you download their Bookshelf app, you can get books including the following for free:
+    - All These Things Shall Give Thee Experience – Neal A. Maxwell
+    - The Power of Everyday Missionaries – Clayton M. Christensen
+    - The Beginning of Better Days – Sheri Dew & Virginia Pearce
+    - Be Your Best Self – Thomas S. Monson
 - https://www.churchofjesuschrist.org/study/manual/jesus-the-christ?lang=eng 
 - Books
   - Eyring dad
@@ -129,6 +133,10 @@ Cumorah and lds growth stats
   - George Q. Cannon - My first mission 
   - Saints
   - Parley P Pratt Autobiography, Key to the Science of Theology
+Jesus the Christ – James E. Talmage
+Lectures on Faith – Joseph Smith
+The Joseph Smith Papers – Joseph Smith
+Gospel Doctrine – Joseph F. Smith
 - https://support.deseretbook.com/article/224-free-books-with-bookshelf-app 
 
 ---
